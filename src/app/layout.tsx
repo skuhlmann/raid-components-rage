@@ -24,30 +24,6 @@ export default function RootLayout({
             <Link href="/" className="hover:text-foreground transition-colors">
               Home
             </Link>
-            <Link
-              href="/components"
-              className="hover:text-foreground transition-colors"
-            >
-              Components
-            </Link>
-            <Link
-              href="/navigation"
-              className="hover:text-foreground transition-colors"
-            >
-              Navigation & Layout
-            </Link>
-            <Link
-              href="/data-display"
-              className="hover:text-foreground transition-colors"
-            >
-              Data Display
-            </Link>
-            <Link
-              href="/advanced-components"
-              className="hover:text-foreground transition-colors"
-            >
-              Advanced Components
-            </Link>
           </nav>
           <div className="mt-2 opacity-60">A RaidGuild Campaign</div>
         </footer>
